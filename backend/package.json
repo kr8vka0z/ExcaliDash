@@ -68,5 +68,9 @@
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3",
     "vitest": "^4.1.12"
+  },
+  "overrides": {
+    "engine.io": "6.6.12",
+    "ws": "8.23.0"
   }
 }
